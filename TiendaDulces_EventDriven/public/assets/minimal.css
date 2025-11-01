@@ -1,0 +1,116 @@
+/* Minimal Candy Store UI
+   Clean surfaces, generous whitespace, pastel accents, high readability */
+:root{
+  --surface: #ffffff;
+  --bg: #fafbfc;
+  --text: #1f2328;
+  --muted: #6a7178;
+  --border: #e6e8eb;
+  --accent: #ff6fa9;      /* candy pink */
+  --accent-2: #7bd6ff;    /* soft blue */
+  --success: #28a745;
+  --danger: #e03131;
+  --radius: 12px;
+  --shadow: 0 2px 12px rgba(0,0,0,.06);
+  --shadow-sm: 0 1px 4px rgba(0,0,0,.06);
+}
+
+* { box-sizing: border-box; }
+html, body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+  line-height: 1.45;
+}
+
+.container { max-width: 1080px; }
+
+/* Navbar */
+.navbar {
+  background: var(--surface) !important;
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+.navbar .navbar-brand {
+  color: var(--text) !important;
+  font-weight: 700;
+  letter-spacing: .2px;
+}
+.navbar .nav-link {
+  color: var(--muted) !important;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--text) !important;
+}
+
+/* Buttons */
+.btn { border-radius: 10px; font-weight: 600; }
+.btn-primary {
+  background: var(--accent); border-color: var(--accent);
+}
+.btn-primary:hover { filter: brightness(.95); }
+.btn-success {
+  background: var(--success); border-color: var(--success);
+}
+.btn-outline-primary { color: var(--accent); border-color: var(--accent); }
+.btn-outline-primary:hover { background: var(--accent); border-color: var(--accent); }
+.btn-outline-danger { color: var(--danger); border-color: var(--danger); }
+.btn-outline-danger:hover { background: var(--danger); border-color: var(--danger); }
+
+/* Cards */
+.card { border-radius: var(--radius); border: 1px solid var(--border); box-shadow: var(--shadow); }
+
+/* Forms */
+.form-control, .form-select {
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+.form-label { color: var(--muted); font-weight: 600; }
+
+/* Tables */
+.table {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.table thead th {
+  background: #f7f8f9;
+  color: var(--muted);
+  border-bottom: 1px solid var(--border) !important;
+  font-weight: 700;
+}
+.table tbody tr + tr td { border-top: 1px solid var(--border); }
+.table tbody tr:hover { background: #fcfdff; }
+
+/* Alerts */
+.alert { border: 1px solid var(--border); border-radius: 10px; box-shadow: var(--shadow-sm); }
+
+/* Footer */
+.footer-minimal {
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  padding: 22px 0;
+  color: var(--muted);
+  margin-top: 40px;
+}
+
+/* Badges */
+.badge-candy {
+  background: #ffe7f1; color: var(--accent);
+  border-radius: 999px; padding: .25rem .55rem; font-weight: 700;
+}
+
+/* Images in tables */
+.table img { border-radius: 8px; border: 1px solid var(--border); }
+
+/* Spacing helpers */
+.section-title { font-size: 1.1rem; font-weight: 800; margin: 8px 0 12px; }
+.muted { color: var(--muted); }
+
+
+/* Ajustes rápidos si ya había estilos previos */
+body{
+  background-attachment: fixed;
+}

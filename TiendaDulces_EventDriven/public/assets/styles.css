@@ -1,0 +1,143 @@
+/* Candy Store Theme */
+:root{
+  --candy-pink: #ff6fa9;
+  --candy-blue: #6fc3ff;
+  --candy-mint: #7be4c8;
+  --candy-yellow: #ffd166;
+  --candy-purple: #b79cff;
+  --candy-red: #ff4d6d;
+  --ink: #2b2d42;
+  --bg-soft: #fff7fb;
+}
+
+html, body{
+  height:100%;
+  background:
+    radial-gradient(ellipse at 20% 10%, rgba(255,223,249,.6), transparent 50%),
+    radial-gradient(ellipse at 80% 0%, rgba(223,245,255,.6), transparent 50%),
+    radial-gradient(ellipse at 50% 100%, rgba(255,245,231,.6), transparent 45%),
+    var(--bg-soft);
+  font-family: 'Poppins', 'Baloo 2', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji', sans-serif;
+}
+
+.navbar{
+  background: linear-gradient(90deg, var(--candy-pink), var(--candy-purple), var(--candy-blue));
+  box-shadow: 0 10px 24px rgba(0,0,0,.08);
+}
+
+.navbar-brand{
+  font-weight: 800;
+  letter-spacing:.3px;
+  text-shadow: 0 2px 10px rgba(255,255,255,.3);
+}
+
+.card{
+  border: 0;
+  border-radius: 22px;
+  box-shadow: 0 12px 32px rgba(43,45,66,.06);
+}
+
+.btn{
+  border-radius: 14px;
+  font-weight:600;
+}
+
+.btn-success{
+  background: linear-gradient(135deg, var(--candy-mint), #5ed2b6);
+  border: 0;
+}
+.btn-primary{
+  background: linear-gradient(135deg, var(--candy-blue), #4aa7f0);
+  border: 0;
+}
+.btn-outline-primary{
+  color: var(--candy-blue);
+  border-color: var(--candy-blue);
+}
+.btn-outline-primary:hover{
+  background: var(--candy-blue);
+  border-color: var(--candy-blue);
+}
+
+.btn-outline-danger{
+  color: var(--candy-red);
+  border-color: var(--candy-red);
+}
+.btn-outline-danger:hover{
+  background: var(--candy-red);
+  border-color: var(--candy-red);
+}
+
+.table{
+  --bs-table-striped-bg: rgba(255, 111, 169, .05);
+  --bs-table-hover-bg: rgba(111, 195, 255, .08);
+  border-collapse: separate;
+  border-spacing: 0 8px;
+}
+.table thead th{
+  font-weight:700;
+  color: var(--ink);
+  border:0 !important;
+}
+.table tbody tr{
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,.03);
+}
+.table td, .table th{
+  border:0 !important;
+  vertical-align: middle;
+}
+.table tbody tr:hover{
+  transform: translateY(-2px);
+  transition:.2s ease;
+}
+
+.badge-candy{
+  background: linear-gradient(135deg, var(--candy-yellow), #ffc14d);
+  color: #623e00;
+  border-radius: 999px;
+  padding: .35rem .7rem;
+  font-weight:700;
+}
+
+.header-banner{
+  background: linear-gradient(135deg, rgba(255,111,169,.15), rgba(103, 76, 164, .15));
+  border: 2px dashed rgba(255,111,169,.35);
+  border-radius: 22px;
+  padding: 14px 18px;
+  display:flex; align-items:center; gap:12px;
+  margin-top: 14px;
+}
+
+.header-banner .emoji{
+  font-size: 28px;
+}
+
+.form-control, .form-select{
+  border-radius: 14px;
+  border: 2px solid rgba(0,0,0,.06);
+}
+
+.footer-candy{
+  padding: 24px 0;
+  margin-top: 40px;
+  background: linear-gradient(90deg, rgba(255,111,169,.25), rgba(183,156,255,.25), rgba(111,195,255,.25));
+  backdrop-filter: blur(4px);
+  color: #222;
+}
+
+.alert{
+  border:0;
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(0,0,0,.05);
+}
+
+.nav-link, .btn, .form-control, .form-select, .card, .table tbody tr{
+  transition: all .2s ease;
+}
+
+
+/* Ajustes rápidos si ya había estilos previos */
+body{
+  background-attachment: fixed;
+}

@@ -1,0 +1,10 @@
+/* Kids tweaks: larger tap targets and rounded product thumbs */
+.btn { border-radius: 18px; font-weight: 700; }
+.product-card .thumb img { border-radius: 16px; }
+.badge-candy { font-size: .85rem; }
+
+
+/* Ajustes rápidos si ya había estilos previos */
+body{
+  background-attachment: fixed;
+}
